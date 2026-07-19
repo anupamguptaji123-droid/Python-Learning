@@ -1,0 +1,2 @@
+# write a program to clear the clutter inside a folder on your computer.
+# you should use os module to remote all the png image from 1.ong all the way till n.ng where n is the number of png files in that folder. Do the same for other file formats. 

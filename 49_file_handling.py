@@ -1,0 +1,96 @@
+# +++++++++++++ Reading a file +++++++++++
+
+# f = open('myfile.txt', 'r')
+# f = open('myfile.txt', 'rt')  #text
+# f = open('myfile.txt', 'rb')  #binary
+# f = open('myfile.txt')
+# print(f)
+# text = f.read()
+# print(text)
+# f.close()
+
+# ++++++++++++++++ Writing a file +++++++++++++++
+
+# f = open('myfile.txt', 'w')
+# f.write('Hello world!')
+# f.close() 
+
+# f = open('myfile.txt', 'a')   #append
+# f.write('Hello world!')
+# f.close()
+
+# with open('myfile.txt', 'a') as f:
+#   f.write("Hey I am iside with")
+
+# f = open('myfile.txt', 'r')
+# while True:
+#   line = f.readline()
+#   if not line:
+#     break
+#   print(line)
+
+f = open('myfile.txt', 'r')
+i = 0
+while True:
+  i = i + 1
+  line = f.readline()
+  if not line:
+    break
+  # m1 = line.split(",")[0]
+  # m2 = line.split(",")[1]
+  # m3 = line.split(",")[2]
+  # print(f"Marks of student {i} in Maths is: {m1}")
+  # print(f"Marks of student {i} in English is: {m2}")
+  # print(f"Marks of student {i} in SST is: {m3}")
+  # print(line)
+
+  #  integer value
+
+  # m1 = int(line.split(",")[0])
+  # m2 = int(line.split(",")[1])
+  # m3 = int(line.split(",")[2])
+  # print(f"Marks of student {i} in Maths is: {m1*2}")
+  # print(f"Marks of student {i} in English is: {m2*2}")
+  # print(f"Marks of student {i} in SST is: {m3*2}")
+  
+  # print(line)
+
+
+# open new file and add new lines
+
+f = open('myfile2.txt', 'w')
+lines = ['line1\n', 'line 2\n', 'line 3\n']
+f.writelines(lines)
+f.close
+
+
+# ++++++++ Seek() ++++++++++
+  
+# with open('file.txt', 'r') as f:
+#   print(type(f))  #Move to the 10th byte in the file
+#   f.seek(10)
+
+#   # Read the next 5 bytes
+#   data = f.read(5)
+#   print(data)
+
+# ++++++++++++ tell() ++++++++++++++
+
+# with open('file.txt', 'r') as f:
+#   print(type(f))  #Move to the 10th byte in the file
+#   f.seek(10)
+
+#   # Read the next 5 bytes
+#   print(f.tell())
+#   data = f.read(5)
+#   print(data)
+
+
+# ++++++++++++ truncate() +++++++++++++++++
+
+with open('sample.txt', 'w') as f:
+  f.write('Hello world!')
+  f.truncate(5)
+
+  with open('sample.txt', 'r') as f:
+    print(f.read())
