@@ -22,7 +22,7 @@ def func1():
   finally:
    print("I am always executed")
 
-  # print("I am always executed")
+  print("I am always executed")
 
 x = func1()
 print(x)
